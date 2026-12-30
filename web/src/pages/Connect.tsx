@@ -39,6 +39,11 @@ Do not approve audio; the owner does that. Ask me before changing anything.`;
     <div className="space-y-5">
       <h1 className="text-2xl font-bold">{t.connect}</h1>
       <p>{t.connectIntro}</p>
+      <section className={card}>
+        <h2 className="font-semibold">{t.workflow}</h2>
+        <img src="/workflow.jpg" alt={t.workflowAlt} className="w-full rounded-lg border border-slate-200" />
+        <p className="text-sm text-slate-600">{t.workflowHint}</p>
+      </section>
       <Current t={t} />
       <section className={card}>
         <h2 className="font-semibold">{t.address}</h2>

@@ -50,6 +50,11 @@ export function Projects({ t }: { t: Text }) {
         <button className={primary}>{t.newProject}</button>
       </form>
       {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
+      <section className="space-y-3 rounded-xl border border-slate-200 bg-white p-4">
+        <h2 className="font-semibold">{t.roadmap}</h2>
+        <img src="/roadmap.jpg" alt={t.roadmapAlt} className="w-full rounded-lg border border-slate-200" />
+        <p className="text-sm text-slate-600">{t.roadmapHint}</p>
+      </section>
     </div>
   );
 }
