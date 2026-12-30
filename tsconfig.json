@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ESNext", "moduleResolution": "Bundler", "lib": ["ES2023", "DOM"],
+    "jsx": "react-jsx", "strict": true, "noEmit": true, "allowImportingTsExtensions": true,
+    "skipLibCheck": true, "resolveJsonModule": true, "types": ["node", "vite/client"]
+  },
+  "include": ["server", "electron", "web/src", "test", "types.d.ts", "vite.config.ts"]
+}
